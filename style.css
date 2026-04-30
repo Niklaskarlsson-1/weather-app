@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(to bottom, #4a90e2, #145687);
+  font-family: "Arial", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  color: #fff;
+}
+
+#weather-app {
+  background: #ffffff26;
+  max-width: 400px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 12px 24px #00000033;
+  backdrop-filter: blur(20px);
+  border: 1px solid #ffffff4d;
+  text-align: center;
+  color: #fff;
+}
+
+h1,
+h2,
+p {
+  margin: 15px 0;
+}
+
+#search-section {
+  margin: 20px 0;
+}
+
+#city-input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ffffff80;
+  font-size: 16px;
+  background: #ffffff33;
+  color: #fff;
+}
+
+#city-input::placeholder {
+  color: #ffffffb3;
+}
+
+#search-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(to right, #1e90ff, #1c75d9);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+#search-btn:hover {
+  background: linear-gradient(to right, #1c75d9, #1a6bb5);
+}
+
+#current-weather {
+  margin: 25px 0;
+}
+
+#current-weather.hidden {
+  display: none;
+}
+
+#weather-icon {
+  width: 120px;
+  height: 120px;
+  margin: 15px auto;
+  display: block;
+}
+
+#weather-info {
+  margin-top: 10px;
+}
+
+#city-name {
+  font-size: 26px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+#temperature {
+  font-size: 58px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+#weather-description {
+  font-size: 20px;
+  text-transform: capitalize;
+  font-style: italic;
+  margin-top: 5px;
+}
+
+#hourly-forecast {
+  margin-top: 30px;
+}
+
+#hourly-forecast.hidden {
+  display: none;
+}
+
+#forecast-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding: 15px;
+  border-radius: 12px;
+  background: #ffffff33;
+  backdrop-filter: blur(10px);
+  scrollbar-width: thin;
+  scrollbar-color: #ffffff66 #ffffff1a;
+}
+
+.forecast-item {
+  flex: 0 0 auto;
+  width: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #0000004d;
+  border-radius: 12px;
+  padding: 20px;
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 6px 12px #00000033;
+}
+
+.forecast-item img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 10px;
+}
+
+.forecast-item span {
+  font-size: 20px;
+}
